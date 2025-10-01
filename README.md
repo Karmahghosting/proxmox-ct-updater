@@ -35,6 +35,7 @@ Il inclut :
 
 🧱 Arborescence du projet
 
+```bash
 proxmox-ct-updater/
 ├── README.md
 ├── LICENSE
@@ -43,6 +44,7 @@ proxmox-ct-updater/
 └── systemd/
     ├── proxmox-ct-update.service
     └── proxmox-ct-update.timer
+```
 
 ------------------------------------------------------------
 
