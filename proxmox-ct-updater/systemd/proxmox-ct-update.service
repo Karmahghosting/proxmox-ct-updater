@@ -1,0 +1,10 @@
+[Unit]
+Description=Proxmox CT monthly updater
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/proxmox-ct-update.sh --run-scheduled
+User=root
+Group=root
